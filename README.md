@@ -84,7 +84,7 @@ Never commit API keys, database passwords, or other credentials to GitHub.
 
 ## Live Application
 
-[Open InsightIQ – Live Streamlit App](PASTE_YOUR_STREAMLIT_APP_URL_HERE)
+[Open InsightIQ – Live Streamlit App](https://insightiq-sbgrgnpkifmjs2x3owznm5.streamlit.app)
 
 ## GitHub Repository
 
